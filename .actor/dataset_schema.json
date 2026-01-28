@@ -1,0 +1,120 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "marketplace": {
+                "type": "string",
+                "description": "Marketplace name (shopee, lazada, tiktokshop, amazon, borong)"
+            },
+            "country": {
+                "type": "string",
+                "description": "Country code (MY for Malaysia)"
+            },
+            "name": {
+                "type": "string",
+                "description": "Product name"
+            },
+            "price": {
+                "type": "string",
+                "description": "Product price"
+            },
+            "sold": {
+                "type": "string",
+                "description": "Number of items sold"
+            },
+            "location": {
+                "type": "string",
+                "description": "Seller location"
+            },
+            "url": {
+                "type": "string",
+                "description": "Product URL"
+            },
+            "scrapedAt": {
+                "type": "string",
+                "description": "Timestamp when data was scraped"
+            }
+        },
+        "required": ["marketplace", "name", "url"]
+    },
+    "views": {
+        "overview": {
+            "title": "All Products",
+            "description": "Overview of all scraped products from Malaysia marketplaces",
+            "transformation": {
+                "fields": ["marketplace", "name", "price", "sold", "location", "url", "brand", "supplier", "scrapedAt"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "marketplace": {
+                        "label": "Marketplace",
+                        "format": "text"
+                    },
+                    "name": {
+                        "label": "Product Name",
+                        "format": "text"
+                    },
+                    "brand": {
+                        "label": "Brand",
+                        "format": "text"
+                    },
+                    "supplier": {
+                        "label": "Supplier",
+                        "format": "text"
+                    },
+                    "price": {
+                        "label": "Price",
+                        "format": "text"
+                    },
+                    "sold": {
+                        "label": "Sold",
+                        "format": "text"
+                    },
+                    "location": {
+                        "label": "Location",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "Product URL",
+                        "format": "link"
+                    },
+                    "scrapedAt": {
+                        "label": "Scraped At",
+                        "format": "date"
+                    }
+                }
+            }
+        },
+        "by_marketplace": {
+            "title": "By Marketplace",
+            "description": "Products grouped by marketplace",
+            "transformation": {
+                "fields": ["marketplace", "name", "price", "url"],
+                "desc": true
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "marketplace": {
+                        "label": "Marketplace",
+                        "format": "text"
+                    },
+                    "name": {
+                        "label": "Product Name",
+                        "format": "text"
+                    },
+                    "price": {
+                        "label": "Price",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

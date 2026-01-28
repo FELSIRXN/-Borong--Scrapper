@@ -1,0 +1,9 @@
+{
+	"id": "qspWVARTdttY0Kd",
+	"json": "{\"id\":\"qspWVARTdttY0Kd\",\"url\":\"https://market.borong.com/products?search=laptop\",\"loadedUrl\":\"https://market.borong.com/products?search=laptop\",\"uniqueKey\":\"https://market.borong.com/products?search=laptop\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"marketplace\":\"borong\",\"keyword\":\"laptop\",\"label\":\"BORONG_SEARCH\",\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-01-28T10:34:54.448Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://market.borong.com/products?search=laptop",
+	"url": "https://market.borong.com/products?search=laptop"
+}

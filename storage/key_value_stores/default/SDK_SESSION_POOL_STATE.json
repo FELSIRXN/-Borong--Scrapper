@@ -1,0 +1,152 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_Nl11YshSJf",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-28T11:24:45.333Z",
+      "createdAt": "2026-01-28T10:34:45.333Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_93yDG6PL7u",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "XSRF-TOKEN",
+            "value": "eyJpdiI6IjFmR1FDVjgydG81bi9mblA2eXVEZVE9PSIsInZhbHVlIjoiM3laa1VraHkvaEpaL2JkZEVUbzlVRkU1Mk1Ibm1DNFFJaU1aRzNHbWNBZmpTdGcvdkl6UzlIYllscGZiU1JtNFcwbXpvV2oxa0tUdW5QUGFQMC9jUWt5Z2NOQy8vbU1zTmNzeHdRVXhNclF3bk1ibnVVa0o3RGJLeFZOTjZBSE8iLCJtYWMiOiIzNTIxMjk4OGQ2YTA0YzI4YTFmOGIxNTRlMmM4OWYzMmNjNTA5ZGM0NzA4MTNiOTRjMTNhOGRlYjBiYmYwYjQyIiwidGFnIjoiIn0%3D",
+            "expires": "2026-01-28T12:34:49.376Z",
+            "domain": "market.borong.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": true,
+            "creation": "2026-01-28T10:34:53.560Z",
+            "lastAccessed": "2026-01-28T10:34:53.560Z"
+          },
+          {
+            "key": "borongmyproduction_session",
+            "value": "eyJpdiI6ImFKQStxT3hRRW0yb1h3aFYvbWFBSUE9PSIsInZhbHVlIjoibGxsN2lvL3JUYkRSOFpqb3QvOGFTRytpbm41UlRxSXNQYm42N3BqY2o4bHN1U0ttSEw0NStZU3YrN3plckZjNGZOcmpBYjFvOW5OVTNVNVBRa0YzY2g4dkNpZ1hGdkFKNVVJN2orRVFTd2s5V0Q3Q1VpWllicnlNZnQrN0NlWG0iLCJtYWMiOiIxYzFlNzhhMDMxZGU0ZTBmNDYzYjk4ZWY5MDc1OTdhYzFmYjE0M2JkZjIzOGIyNzljYTZkMDQ3YTc3MzBkNjNiIiwidGFnIjoiIn0%3D",
+            "expires": "2026-01-28T12:34:49.376Z",
+            "domain": "market.borong.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-28T10:34:53.560Z",
+            "lastAccessed": "2026-01-28T10:34:53.560Z"
+          },
+          {
+            "key": "mp_5029e9a9f1b61f42632952284b10e109_mixpanel",
+            "value": "%7B%22distinct_id%22%3A%22%24device%3A36248dc0-759b-4465-b11a-58fa061a8b23%22%2C%22%24device_id%22%3A%2236248dc0-759b-4465-b11a-58fa061a8b23%22%2C%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%2C%22__mps%22%3A%7B%7D%2C%22__mpso%22%3A%7B%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%7D%2C%22__mpus%22%3A%7B%7D%2C%22__mpa%22%3A%7B%7D%2C%22__mpu%22%3A%7B%7D%2C%22__mpr%22%3A%5B%5D%2C%22__mpap%22%3A%5B%5D%7D",
+            "expires": "2027-01-28T10:34:51.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.560Z",
+            "lastAccessed": "2026-01-28T10:34:53.560Z"
+          },
+          {
+            "key": "_gcl_au",
+            "value": "1.1.1287750622.1769596492",
+            "expires": "2026-04-28T10:34:52.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.562Z",
+            "lastAccessed": "2026-01-28T10:34:53.562Z"
+          },
+          {
+            "key": "_fbp",
+            "value": "fb.1.1769596492041.939441521547863153",
+            "expires": "2026-04-28T10:34:52.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.1.1813470650.1769596492",
+            "expires": "2027-03-04T10:34:52.122Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          },
+          {
+            "key": "_ga_TPFCPF2NLD",
+            "value": "GS2.1.s1769596492$o1$g0$t1769596492$j60$l0$h671076402",
+            "expires": "2027-03-04T10:34:52.126Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          },
+          {
+            "key": "_clck",
+            "value": "cxtgat%5E2%5Eg33%5E0%5E2219",
+            "expires": "2027-01-28T10:34:52.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          },
+          {
+            "key": "_hjSessionUser_3698940",
+            "value": "eyJpZCI6ImQ5ZmVhMWE2LTI2YmUtNTJiOS04ZTllLTBhNDdhMTAyMWYzNSIsImNyZWF0ZWQiOjE3Njk1OTY0OTMzNzQsImV4aXN0aW5nIjpmYWxzZX0=",
+            "expires": "2027-01-28T10:34:53.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          },
+          {
+            "key": "_hjSession_3698940",
+            "value": "eyJpZCI6ImZjMTcyNzI2LWUzMzQtNDRjMi05OWI2LWNlMmVmZDgwY2FkMCIsImMiOjE3Njk1OTY0OTMzNzUsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+            "expires": "2026-01-28T11:04:53.000Z",
+            "domain": "borong.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-28T10:34:53.563Z",
+            "lastAccessed": "2026-01-28T10:34:53.563Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-28T11:24:45.334Z",
+      "createdAt": "2026-01-28T10:34:45.334Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}
